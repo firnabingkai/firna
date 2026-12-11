@@ -1,0 +1,293 @@
+<resources>
+    <string name="app_name">AUTOPOS</string>
+    <string name="app_subtitle">Cari Cuan ala Firna</string>
+    <string name="accessibility_service_label">Layanan Gestur AUTOPOS</string>
+    <string name="accessibility_service_description">Menjalankan alur tap, swipe, tunggu, klik teks, dan buka aplikasi terjadwal menggunakan gestur layar.</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_schedule">Jadwal</string>
+    <string name="nav_tap_flow">Tap Flow</string>
+    <string name="nav_logs">Riwayat</string>
+    <string name="nav_settings">Pengaturan</string>
+
+    <!-- Common Actions -->
+    <string name="action_run_now">Tes Sekarang</string>
+    <string name="action_test">Tes</string>
+    <string name="action_stop">Berhenti</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_new_schedule">Jadwal Baru</string>
+    <string name="action_new_tap_flow">Tap Flow Baru</string>
+    <string name="action_import">Impor JSON</string>
+    <string name="action_import_short">Impor</string>
+    <string name="action_export_all">Ekspor Semua</string>
+    <string name="action_export">Ekspor</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_apply">Terapkan</string>
+    <string name="action_add">Tambah</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_close">Tutup</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_duplicate">Duplikat</string>
+    <string name="action_clear">Bersihkan</string>
+    <string name="action_clear_logs">Hapus Riwayat</string>
+    <string name="action_float_panel">Melayang</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_enable">Aktifkan</string>
+
+    <!-- Empty States -->
+    <string name="empty_schedules_title">Belum ada jadwal</string>
+    <string name="empty_schedules_subtitle">Ketuk tombol + di pojok kanan bawah untuk membuat jadwal baru.</string>
+    <string name="empty_tap_flows_title">Belum ada Tap Flow</string>
+    <string name="empty_tap_flows_subtitle">Ketuk tombol + di pojok kanan bawah atau impor file JSON.</string>
+    <string name="empty_logs_title">Belum ada riwayat</string>
+    <string name="empty_logs_subtitle">Jalankan jadwal atau Tap Flow secara manual, atau tunggu waktu terjadwal untuk melihat hasilnya di sini.</string>
+
+    <!-- Accessibility / Status Banners -->
+    <string name="banner_enable_accessibility">Aktifkan Layanan Aksesibilitas untuk menjalankan Tap Flow.</string>
+    <string name="banner_running">Berjalan: %1$s</string>
+    <string name="banner_step_progress">Langkah %1$d/%2$d • %3$s</string>
+
+    <!-- Schedules Screen & Editor -->
+    <string name="more_schedule_actions">Tindakan jadwal lainnya</string>
+    <string name="delete_schedule_title">Hapus jadwal?</string>
+    <string name="delete_schedule_message">Hapus \"%1$s\"?</string>
+    <string name="no_time_ranges">Belum ada jam</string>
+    <string name="no_tap_flow_selected">Belum pilih Tap Flow</string>
+    <string name="tap_flow_label_prefix">Tap Flow: %1$s</string>
+    <string name="next_trigger_prefix">Berikutnya %1$s</string>
+    <string name="status_off">Nonaktif</string>
+    <string name="edit_schedule_title">Edit Jadwal</string>
+    <string name="new_schedule_title">Jadwal Baru</string>
+    <string name="schedule_name_label">Nama Jadwal</string>
+    <string name="default_new_schedule_name">Jadwal Baru</string>
+    <string name="default_untitled_schedule">Jadwal Tanpa Nama</string>
+    <string name="schedule_saved">Jadwal disimpan</string>
+    <string name="schedule_deleted">Jadwal dihapus</string>
+    <string name="schedule_duplicated">Jadwal diduplikat</string>
+    <string name="tap_flow_section_title">Tap Flow</string>
+    <string name="create_tap_flow">Buat Tap Flow</string>
+    <string name="no_tap_flows_created">Belum ada Tap Flow yang dibuat</string>
+    <string name="select_tap_flow_prompt">Pilih profil Tap Flow</string>
+    <string name="steps_count">%1$d langkah</string>
+    <string name="more_steps_count">+%1$d lainnya</string>
+    <string name="time_ranges_title">Rentang Waktu</string>
+    <string name="add_time_button">Tambah Jam</string>
+    <string name="time_ranges_hint">Setiap rentang memilih waktu acak antara jam Mulai dan Selesai.</string>
+    <string name="days_of_week_title">Hari aktif</string>
+    <string name="preset_all_days">Semua</string>
+    <string name="preset_weekdays">Sen–Jum</string>
+
+    <!-- Days of Week -->
+    <string name="day_mon">Sen</string>
+    <string name="day_tue">Sel</string>
+    <string name="day_wed">Rab</string>
+    <string name="day_thu">Kam</string>
+    <string name="day_fri">Jum</string>
+    <string name="day_sat">Sab</string>
+    <string name="day_sun">Min</string>
+    <string name="days_every_day">Setiap hari</string>
+    <string name="days_mon_fri">Sen–Jum</string>
+    <string name="days_sat_sun">Sab–Min</string>
+    <string name="days_none">Tidak ada hari</string>
+
+    <!-- Manual Time Range Dialog -->
+    <string name="add_time_range_title">Tambah Rentang Jam</string>
+    <string name="add_time_range_desc">Masukkan jam Mulai dan Selesai (format 24 jam JJ:mm). Jadwal akan berjalan di waktu acak di dalam rentang ini.</string>
+    <string name="start_time_label">Mulai (JJ:mm)</string>
+    <string name="end_time_label">Selesai (JJ:mm)</string>
+    <string name="error_invalid_start_time">Masukkan Jam Mulai yang valid JJ:mm (00:00–23:59)</string>
+    <string name="error_invalid_end_time">Masukkan Jam Selesai yang valid JJ:mm (00:00–23:59)</string>
+    <string name="error_end_before_start">Jam selesai harus sama atau setelah jam mulai</string>
+
+    <!-- Tap Flow Screen & Editor -->
+    <string name="more_tap_flow_actions">Tindakan Tap Flow lainnya</string>
+    <string name="launch_floating_tap_flow">Buka Panel Melayang Tap Flow</string>
+    <string name="workflow_steps_count">%1$d langkah</string>
+    <string name="delete_tap_flow_title">Hapus Tap Flow?</string>
+    <string name="delete_tap_flow_message">Hapus \"%1$s\" beserta seluruh langkahnya?</string>
+    <string name="new_tap_flow_title">Tap Flow Baru</string>
+    <string name="edit_tap_flow_title">Edit Tap Flow</string>
+    <string name="default_new_tap_flow_name">Tap Flow Baru</string>
+    <string name="default_untitled_tap_flow">Tap Flow Tanpa Nama</string>
+    <string name="tap_flow_name_label">Nama Tap Flow</string>
+    <string name="float_tap_flow_on_screen">Tampilkan Panel Melayang</string>
+    <string name="workflow_steps_header">Langkah Alur (%1$d)</string>
+    <string name="empty_steps_hint">Ketuk + untuk menambah langkah atau buka Panel Melayang untuk merekam di atas aplikasi lain.</string>
+    <string name="tap_flow_saved">Tap Flow disimpan</string>
+    <string name="tap_flow_exported">Tap Flow diekspor</string>
+    <string name="tap_flow_deleted">Tap Flow dihapus</string>
+    <string name="tap_flow_duplicated">Tap Flow diduplikat</string>
+    <string name="imported_steps_count">Mengimpor %1$d langkah</string>
+    <string name="exported_all_flows">Semua Tap Flow diekspor ke JSON</string>
+    <string name="exported_single_flow">Tap Flow diekspor ke JSON</string>
+    <string name="imported_flows_count">Mengimpor %1$d Tap Flow</string>
+    <string name="export_failed">Gagal ekspor: %1$s</string>
+    <string name="import_failed">Gagal impor: %1$s</string>
+    <string name="picked_coordinate">Koordinat (%1$d, %2$d)</string>
+    <string name="add_step_fab">Tambah langkah</string>
+
+    <!-- Step Types & Edit Dialog -->
+    <string name="step_type_tap">+ Tap</string>
+    <string name="step_type_wait">+ Tunggu</string>
+    <string name="step_type_swipe">+ Geser</string>
+    <string name="step_type_text">+ Teks</string>
+    <string name="step_type_app">+ Aplikasi</string>
+    <string name="step_type_checker">+ Checker</string>
+    <string name="badge_tap">TAP</string>
+    <string name="badge_wait">TUNGGU</string>
+    <string name="badge_swipe">GESER</string>
+    <string name="badge_open_app">BUKA APLIKASI</string>
+    <string name="badge_click_text">KLIK TEKS</string>
+    <string name="badge_checker">CHECKER</string>
+    <string name="edit_step_tap">Edit Langkah Tap</string>
+    <string name="edit_step_wait">Edit Langkah Tunggu</string>
+    <string name="edit_step_swipe">Edit Langkah Geser</string>
+    <string name="edit_step_open_app">Edit Langkah Buka Aplikasi</string>
+    <string name="edit_step_click_text">Edit Langkah Klik Teks</string>
+    <string name="edit_step_checker">Edit Langkah Checker</string>
+    <string name="step_title_label">Judul Langkah</string>
+    <string name="step_title_placeholder">mis. Klik Klaim, Tunggu Muat</string>
+    <string name="pick_coordinate_screen">Pilih Koordinat di Layar</string>
+    <string name="wait_duration_ms">Durasi tunggu (ms)</string>
+    <string name="swipe_start_point">Titik Awal</string>
+    <string name="swipe_end_point">Titik Akhir</string>
+    <string name="pick_start_coordinate">Pilih Koordinat Awal</string>
+    <string name="pick_end_coordinate">Pilih Koordinat Akhir</string>
+    <string name="swipe_duration_ms">Durasi geser (ms)</string>
+    <string name="app_package_name">Nama paket aplikasi</string>
+    <string name="choose_installed_app">Pilih Aplikasi Terpasang</string>
+    <string name="visible_text_label">Teks atau deskripsi di layar</string>
+    <string name="checker_text_label">Teks yang harus terdeteksi di layar</string>
+    <string name="checker_step_hint">Pengaman tanpa klik. Jika teks tidak muncul sesuai durasi tunggu di Pengaturan (misal terhalang Captcha), Tap Flow berhenti &amp; aplikasi ditutup dari Recent Apps.</string>
+    <string name="visible_text_placeholder">mis. Klaim, Lanjut, Check in</string>
+    <string name="exact_text_match">Cocokkan teks persis</string>
+    <string name="exact_text_match_hint">Nonaktif = cocok sebagian teks (abaikan huruf besar/kecil)</string>
+    <string name="choose_app_title">Pilih Aplikasi</string>
+    <string name="search_app_placeholder">Cari nama atau paket</string>
+    <string name="no_package_selected">Belum pilih aplikasi</string>
+    <string name="no_text_set">Belum isi teks</string>
+    <string name="match_exact">persis</string>
+    <string name="match_contains">mengandung</string>
+    <string name="default_step_tap">Tap Layar</string>
+    <string name="default_step_wait">Tunggu</string>
+    <string name="default_step_swipe">Geser Layar</string>
+    <string name="default_step_open_app">Buka Aplikasi</string>
+    <string name="default_step_click_text">Klik Teks</string>
+    <string name="default_step_checker">Checker</string>
+
+    <!-- Overlay Prompt -->
+    <string name="overlay_prompt_title">Izin Tampil di Atas Aplikasi Lain</string>
+    <string name="overlay_prompt_message">Untuk menampilkan panel melayang Tap Flow atau memilih koordinat di aplikasi lain, izinkan \"Tampilkan di atas aplikasi lain\" atau aktifkan Layanan Aksesibilitas AUTOPOS.</string>
+    <string name="allow_overlay">Izinkan Overlay</string>
+    <string name="accessibility_label">Aksesibilitas</string>
+
+    <!-- Logs Screen -->
+    <string name="clear_logs_title">Hapus riwayat eksekusi?</string>
+    <string name="clear_logs_message">Semua catatan riwayat eksekusi akan dihapus.</string>
+    <string name="logs_cleared">Riwayat dihapus</string>
+    <string name="result_success">BERHASIL</string>
+    <string name="result_stopped">DIHENTIKAN</string>
+    <string name="result_failed">GAGAL</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_checker_timeout_title">Durasi Tunggu Checker</string>
+    <string name="settings_checker_timeout_desc">Batas tunggu teks sebelum Checker gagal &amp; tutup aplikasi</string>
+    <string name="duration_seconds_int">%1$d dtk</string>
+    <string name="duration_seconds_dec">%1$.1f dtk</string>
+    <string name="unit_second">detik</string>
+    <string name="checker_timeout_dialog_hint">Atur berapa lama Checker menunggu teks muncul di layar (500–60.000 ms).</string>
+    <string name="checker_timeout_ms_label">Durasi (ms)</string>
+    <string name="checker_timeout_preview_sec">= %1$.1f detik</string>
+    <string name="settings_auto_disable_title">Auto-Off Saat Gagal</string>
+    <string name="settings_auto_disable_desc">Matikan semua jadwal jika gagal berturut-turut</string>
+    <string name="auto_disable_switch_label">Aktifkan Auto-Off</string>
+    <string name="unit_failures">kali gagal</string>
+    <string name="auto_disable_count_badge">%1$dx</string>
+    <string name="settings_accessibility_title">Layanan Aksesibilitas</string>
+    <string name="settings_accessibility_desc">Wajib untuk menjalankan tap, geser, dan klik teks</string>
+    <string name="settings_exact_alarm_title">Alarm Tepat Waktu</string>
+    <string name="settings_exact_alarm_desc_s">Agar jadwal berjalan tepat saat aplikasi tertutup</string>
+    <string name="settings_exact_alarm_desc_old">Diizinkan otomatis pada versi Android ini</string>
+    <string name="settings_battery_title">Optimasi Baterai</string>
+    <string name="settings_battery_desc">Nonaktifkan agar alarm tidak tertunda</string>
+    <string name="settings_overlay_title">Tampil di Atas Aplikasi Lain</string>
+    <string name="settings_overlay_desc">Tampilkan panel melayang &amp; pilih koordinat</string>
+    <string name="status_enabled">Aktif</string>
+    <string name="status_disabled">Nonaktif</string>
+    <string name="status_allowed">Diizinkan</string>
+    <string name="status_required">Wajib</string>
+    <string name="status_unrestricted">Tidak Dibatasi</string>
+    <string name="status_optimized">Dibatasi</string>
+    <string name="status_optional">Opsional</string>
+
+    <!-- ViewModel / Execution Messages -->
+    <string name="msg_enable_accessibility_first">Aktifkan Layanan Aksesibilitas AUTOPOS di Pengaturan dulu</string>
+    <string name="msg_stopping_execution">Menghentikan eksekusi…</string>
+    <string name="msg_no_tap_flow_for_schedule">Belum ada Tap Flow untuk jadwal ini</string>
+    <string name="msg_accessibility_not_enabled">Layanan Aksesibilitas belum aktif</string>
+    <string name="msg_tap_flow_empty">Tap Flow terpilih belum memiliki langkah</string>
+    <string name="msg_completed_steps">Selesai %1$d/%2$d langkah</string>
+    <string name="msg_stopped_at_step">Dihentikan di langkah %1$d/%2$d</string>
+    <string name="msg_could_not_launch">Tidak dapat membuka %1$s</string>
+    <string name="msg_text_not_found">Teks tidak ditemukan di layar: \"%1$s\"</string>
+    <string name="msg_checker_failed">Checker gagal: \"%1$s\" tidak ditemukan (%2$s) — Recent Apps dibersihkan</string>
+    <string name="msg_auto_disabled_all_schedules">%1$dx gagal berturut-turut: semua jadwal otomatis OFF</string>
+    <string name="msg_gesture_failed">Gestur gagal atau terhenti di langkah %1$d/%2$d</string>
+    <string name="msg_unexpected_error">Terjadi kesalahan tak terduga</string>
+    <string name="trigger_manual">Manual</string>
+    <string name="trigger_floating">Melayang</string>
+
+    <!-- Floating Overlay -->
+    <string name="overlay_drag_hint">%1$d langkah • Geser bilah untuk pindah</string>
+    <string name="overlay_enable_service_warn">Aktifkan Layanan Aksesibilitas di AUTOPOS!</string>
+    <string name="overlay_custom_wait_header">Durasi Tunggu</string>
+    <string name="overlay_wait_title_hint">Judul langkah (mis. Tunggu Muat)</string>
+    <string name="overlay_add_wait">Tambah Tunggu</string>
+    <string name="overlay_custom_text_header">Klik Teks &amp; Judul</string>
+    <string name="overlay_text_query_hint">Teks di layar (mis. Klaim, Lanjut)</string>
+    <string name="overlay_exact_match">Cocok persis</string>
+    <string name="overlay_add_text">Tambah Teks</string>
+    <string name="overlay_custom_checker_header">Checker (Pengaman Deteksi Teks)</string>
+    <string name="overlay_checker_query_hint">Teks wajib muncul (mis. Checkout, Berhasil)</string>
+    <string name="overlay_add_checker">Tambah Checker</string>
+    <string name="overlay_choose_app_header">Pilih Aplikasi untuk Dibuka</string>
+    <string name="overlay_steps_expanded">Langkah (%1$d) ▴</string>
+    <string name="overlay_steps_collapsed">Langkah (%1$d) ▾</string>
+    <string name="overlay_open_app_btn">Buka AUTOPOS</string>
+    <string name="overlay_empty_hint">Gunakan + Tap, + Geser, + Tunggu, + Teks, + Aplikasi, atau + Checker.</string>
+    <string name="overlay_touch_tap">Sentuh &amp; lepas di target untuk tambah TAP</string>
+    <string name="overlay_touch_swipe">Tarik dari awal ke akhir untuk tambah GESER</string>
+    <string name="overlay_aim_label">Bidik (%1$d, %2$d)</string>
+    <string name="overlay_release_tap">Lepas untuk tambah TAP (%1$d, %2$d)</string>
+    <string name="overlay_swipe_start">Awal (%1$d, %2$d) — tarik ke tujuan</string>
+    <string name="overlay_swipe_end">Akhir (%1$d, %2$d)</string>
+    <string name="overlay_added_tap">TAP ditambahkan (%1$d, %2$d)</string>
+    <string name="overlay_added_swipe">GESER ditambahkan (%1$d,%2$d) → (%3$d,%4$d)</string>
+    <string name="overlay_capture_prefix">Tangkap %1$s</string>
+    <string name="overlay_aim_for">Sentuh &amp; tarik untuk membidik %1$s</string>
+    <string name="overlay_release_capture">Lepas untuk simpan (%1$d, %2$d)</string>
+    <string name="overlay_saved_coord">Tersimpan (%1$d, %2$d)</string>
+    <string name="overlay_flow_badge">ALUR\n%1$d</string>
+
+    <!-- Telegram Reporting -->
+    <string name="settings_telegram_title">Setting Telegram</string>
+    <string name="settings_telegram_desc">Kirim log otomatis &amp; balas perintah /status</string>
+    <string name="telegram_phone_name_label">Nama HP</string>
+    <string name="telegram_phone_name_hint">contoh: HP-A</string>
+    <string name="telegram_bot_token_label">Token Bot</string>
+    <string name="telegram_bot_token_hint">123456789:ABCdef...</string>
+    <string name="telegram_show_token">Tampilkan</string>
+    <string name="telegram_chat_id_label">Chat ID Grup</string>
+    <string name="telegram_chat_id_hint">-1001234567890</string>
+    <string name="telegram_enable_label">Aktifkan kirim log ke Telegram</string>
+    <string name="telegram_test_send">Tes Kirim</string>
+    <string name="telegram_settings_saved">Pengaturan Telegram disimpan</string>
+    <string name="telegram_status_command_hint">Tips: Kirim /status atau /status@namabot di grup tujuan untuk cek status terakhir aplikasi.</string>
+    <string name="telegram_error_missing_credentials">Token Bot dan Chat ID grup wajib diisi</string>
+    <string name="telegram_error_rate_limited">Terlalu cepat (429), coba lagi dalam %1$d detik</string>
+    <string name="telegram_log_test_success">Tes kirim berhasil: %1$s</string>
+    <string name="telegram_log_test_failed">Tes kirim gagal: %1$s</string>
+    <string name="telegram_status_running">Menjalankan %1$s (langkah %2$d/%3$d: %4$s)</string>
+    <string name="telegram_status_idle">Siaga (belum ada log)</string>
+    <string name="telegram_warning_conflict_409">Konflik polling Telegram (409), mencoba lagi dalam 10 detik</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "AUTOPOS",
+  "description": "Local Android screen tap and schedule automation app with Room storage, flexible time-range AlarmManager scheduler, Tap Flow workflows, and AccessibilityService execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
